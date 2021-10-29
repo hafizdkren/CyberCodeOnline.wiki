@@ -33,6 +33,11 @@ prevent to die from join dungeon without preparation.`
 
 For more info, you can check on "Profile" -> "Tutorial" -> "Dungeon"
 
+*If you want to learn more about the combat system and how to play in dungeon, skipping, mining, and many more.  
+Just using the link right in down below.*
+
+##### [Gameplay Tutorial](https://cybercode-online.fandom.com/wiki/Beginners_Basic_tutorial)
+
 ## Can I contribute to this game?
 
 > YES, YOU ARE!
@@ -48,4 +53,4 @@ As long as you follow the guidelines, everything will be OK
 
 *If you interest with contributing on CyberCode Online,  please fork or clone the repo or adding file on the repo with the the how to contribute link right on down below.*
 
-[Contributing Tutorial](https://cybercode-online.fandom.com/wiki/GitHub_PR_Tutorial)
+##### [Contributing Tutorial](https://cybercode-online.fandom.com/wiki/GitHub_PR_Tutorial)
