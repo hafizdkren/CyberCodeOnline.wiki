@@ -1,6 +1,6 @@
 # Welcome to the CyberCodeOnline wiki!
 
-### This is a Wiki page for everything you need about our Game.
+**This is a Wiki page for everything you need about our Game.**
 
 > And when I say our. I meant it...
 
