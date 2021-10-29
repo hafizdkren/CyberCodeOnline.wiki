@@ -27,7 +27,7 @@ try how to battle on
 
 If you already confident enough with the game, you can proceed to dungeon by select 'Dungeon' and choose 'Explore'  
 for first try.  
-` Notation here: You need to adding "Pain Away" as item on your Inventory, if not then you cannot proceed. Since  
+` Notation here: You need to add "Pain Away" as item on your Inventory, if not then you cannot proceed. Since  
 the new release require you to adding it before insert dungeon. this is added feature in order to let new player  
 prevent to die from join dungeon without preparation.`
 
