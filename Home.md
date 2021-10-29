@@ -46,6 +46,6 @@ Or, if you interesting on creative writing, you can making the lore for the game
 As long as you follow the guidelines, everything will be OK  
 (Trying to imagine the last part with GLaDOS voice... LULW).
 
-##### If you interest with contributing on CyberCode Online,  please fork or clone the repo or adding file on the repo with the the how to contribute link right on down below.
+*If you interest with contributing on CyberCode Online,  please fork or clone the repo or adding file on the repo with the the how to contribute link right on down below.*
 
 [Contributing Tutorial](https://cybercode-online.fandom.com/wiki/GitHub_PR_Tutorial)
