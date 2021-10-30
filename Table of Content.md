@@ -2,13 +2,13 @@
 
 ## PC User
 
-### [Account](../blob/tutorial/Account.md)
+### [Account](../tree/tutorial/Account.md)
 
-### [Combat](../blob/tutorial/Combat.md)
+### [Combat](../tree/tutorial/Combat.md)
 
-### [Crafting](../blob/tutorial/Crafting.md)
+### [Crafting](../tree/tutorial/Crafting.md)
 
-### [Inventory](../blob/tutorial/Inventory.md)
+### [Inventory](../tree/tutorial/Inventory.md)
 
 ### [](
 
@@ -26,7 +26,7 @@
 
 ### [](
 
-### [Combat](../blob/mobile-tutorial/combat.md)
+### [Combat](../tree/mobile-tutorial/combat.md)
 
 ### [](
 
