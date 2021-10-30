@@ -2,13 +2,13 @@
 
 ## PC User
 
-### [Account](tree/../tutorial/Account.md)
+### [Account](https://github.com/DexterHuang/CyberCodeOnline/tutorial/Account.md)
 
-### [Combat](tree/../tutorial/Combat.md)
+### [Combat](https://github.com/DexterHuang/CyberCodeOnline/tutorial/Combat.md)
 
-### [Crafting](tree/../tutorial/Crafting.md)
+### [Crafting](https://github.com/DexterHuang/CyberCodeOnline/tutorial/Crafting.md)
 
-### [Inventory](tree/../tutorial/Inventory.md)
+### [Inventory](https://github.com/DexterHuang/CyberCodeOnline/tutorial/Inventory.md)
 
 ### [](
 
@@ -26,7 +26,7 @@
 
 ### [](
 
-### [Combat](tree/../mobile-tutorial/combat.md)
+### [Combat](https://github.com/DexterHuang/CyberCodeOnline/mobile-tutorial/combat.md)
 
 ### [](
 
