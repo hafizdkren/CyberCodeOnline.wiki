@@ -26,7 +26,7 @@
 
 ### [](
 
-### [](
+### [Combat](../mobile-tutorial/combat.md}
 
 ### [](
 
