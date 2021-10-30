@@ -10,7 +10,7 @@
 
 ### [Inventory](https://github.com/DexterHuang/CyberCodeOnline/blob/master/tutorial/Inventory.md)
 
-### [](
+### [Stats](../blob/master/tutorial/Stats.md)
 
 ### [](
 
