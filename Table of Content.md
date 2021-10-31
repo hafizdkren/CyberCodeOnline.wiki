@@ -2,38 +2,52 @@
 
 ## PC User
 
-### [Account](../blob/master/tutorial/Account.md)
+### Player Interaction
 
-### [Surrounding](..//blob/master/tutorial/Surrounding.md)
+#### [Account](../blob/master/tutorial/Account.md)
 
-### [Combat](../blob/master/tutorial/Combat.md)
+### Gameplay
 
-### [Co-operation](../blob/master/tutorial/co-op.md)
+#### [Surrounding](..//blob/master/tutorial/Surrounding.md)
 
-### [Crafting](../blob/master/tutorial/Crafting.md)
+#### [Combat](../blob/master/tutorial/Combat.md)
 
-### [Equipment](../blob/master/tutorial/equipment.md)
+#### [Co-operation](../blob/master/tutorial/co-op.md)
 
-### [Inventory](../blob/master/tutorial/Inventory.md)
+### Item and Resources
 
-### [Resources](../blob/master/tutorial/resources.md)
+#### [Crafting](../blob/master/tutorial/Crafting.md)
 
-### [Experience](../blob/master/tutorial/experience.md)
+#### [Equipment](../blob/master/tutorial/equipment.md)
 
-### [Stats](../blob/master/tutorial/Stats.md)
+#### [Inventory](../blob/master/tutorial/Inventory.md)
 
-### [Quests](../blob/master/tutorial/quests.md)
+#### [Resources](../blob/master/tutorial/resources.md)
 
-### [FaQ](../blob/master/tutorial/faq.md)
+### Stats and Level
+
+#### [Experience](../blob/master/tutorial/experience.md)
+
+#### [Stats](../blob/master/tutorial/Stats.md)
+
+#### [Quests](../blob/master/tutorial/quests.md)
+
+### Others
+
+#### [FaQ](../blob/master/tutorial/faq.md)
 
 ## Mobile User
 
-### [Account](../blob/master/mobile-tutorial/account.md)
+### Player Interaction
 
-### [Chat](../blob/master/mobile-tutorial/chat.md)
+#### [Account](../blob/master/mobile-tutorial/account.md)
 
-### [Combat](../blob/master/mobile-tutorial/combat.md)
+#### [Chat](../blob/master/mobile-tutorial/chat.md)
 
-### [Dungeon](../blob/master/mobile-tutorial/dungeon.md)
+### Gameplay
 
-### [Equipment](../blob/master/mobile-tutorial/equipment.md)
+#### [Combat](../blob/master/mobile-tutorial/combat.md)
+
+#### [Dungeon](../blob/master/mobile-tutorial/dungeon.md)
+
+#### [Equipment](../blob/master/mobile-tutorial/equipment.md)
